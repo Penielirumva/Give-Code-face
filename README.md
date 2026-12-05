@@ -19,7 +19,7 @@ A mark of 55% (D+) or higher passes a course. An overall Pass requires all three
 ## How to Run the Python Program
 
 1. Open the `Give-code-face` folder in VS Code.
-2. Open the terminal and run `python main.py`.
+2. Open the terminal and run `python file called main.py`.
 3. Enter the marks for Intro to Computing, Precalculus I, and FDE I in that order. Press Enter after each mark.
 
 ## Test Results
