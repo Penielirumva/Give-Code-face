@@ -29,17 +29,9 @@ Marks and grades are listed in course order. **P** means Pass and **F** means Fa
 | Test       | Marks       | Python output            | Website output           
 | ---------- | ----------- | ------------------------ | ------------------- 
 | Normal     | 90, 89, 78  | A+ P, A+ P, B+ P; 85% P  | A+ P, A+ P, B+ P; 85% P  
-
-
 | Pass cutoff| 55, 55, 55  | D+ P, D+ P, D+ P; 55% P  | D+ P, D+ P, D+ P; 55% P  
-
-
 | One fail   | 80, 70, 45  | A P, B P, E F; 65% F     | A P, B P, E F; 65% F     
-
-
 |Valid limits | 0, 100, 60 | E F, A+ P, C P; 53% F    | E F, A+ P, C P; 53% F    
-
-
 | Invalid    | 70, -5, 60  | Precalculus I error      | Precalculus I error     
 
 Both versions use the same message for the invalid mark:
