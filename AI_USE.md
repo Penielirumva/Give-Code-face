@@ -10,12 +10,12 @@ The Python code supplied for the first website version used the original course 
 
 
 # Read the three course marks as whole numbers for program simplicity.
-computingmark = int(input("Enter the Intro to Computing mark: "))
-precalculusmark = int(input("Enter the WOC Precalculus I mark: "))
-fdemark = int(input("Enter the FDE I mark: "))
+    computingmark = int(input("Enter the Intro to Computing mark: "))
+    precalculusmark = int(input("Enter the WOC Precalculus I mark: "))
+    fdemark = int(input("Enter the FDE I mark: "))
 
 # Only marks from 0 to 100 are accepted.
-if (0 <= computingmark <= 100 and 0 <= precalculusmark <= 100 and 0 <= fdemark <= 100):
+    if (0 <= computingmark <= 100 and 0 <= precalculusmark <= 100 and 0 <= fdemark <= 100):
 
 ## Lets Check the highest grade first because a mark can meet several cutoffs.
 
