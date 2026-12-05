@@ -6,7 +6,6 @@
 ## Prompt 1 — Build the Grade Checker
 
 Build a simple, mobile-friendly Grade Checker using the Python program below. Accept three whole-number marks from 0 to 100. Keep the same grade cutoffs, pass rules, and course-specific error messages. Show each course’s letter grade and pass or fail result, followed by the average and overall verdict. Display the average as a whole percentage by dropping the decimal part.
-
 The Python code supplied for the first website version used the original course label, `WOC Precalculus I`.
 
 
@@ -18,7 +17,7 @@ fdemark = int(input("Enter the FDE I mark: "))
 # Only marks from 0 to 100 are accepted.
 if (0 <= computingmark <= 100 and 0 <= precalculusmark <= 100 and 0 <= fdemark <= 100):
 
-    # Lets Check the highest grade first because a mark can meet several cutoffs.
+## Lets Check the highest grade first because a mark can meet several cutoffs.
 
 # Intro to Computing
     if computingmark >= 85:
