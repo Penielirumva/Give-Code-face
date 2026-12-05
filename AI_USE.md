@@ -20,7 +20,7 @@ if (0 <= computingmark <= 100 and 0 <= precalculusmark <= 100 and 0 <= fdemark <
 
     # Lets Check the highest grade first because a mark can meet several cutoffs.
 
-    # Intro to Computing
+# Intro to Computing
     if computingmark >= 85:
         computingGrade = "A+"
     elif computingmark >= 80:
@@ -59,7 +59,7 @@ if (0 <= computingmark <= 100 and 0 <= precalculusmark <= 100 and 0 <= fdemark <
     else:
         precalculusGrade = "E"
 
-        # fde
+# fde
 
     if fdemark >= 85:
         fdeGrade = "A+"
@@ -114,7 +114,7 @@ if (0 <= computingmark <= 100 and 0 <= precalculusmark <= 100 and 0 <= fdemark <
     print(f"FDE I: {fdeGrade} ({fde_result})")
     print(f"\nAverage: {int(average_mark)}%")
     print(f"Overall verdict: {overall_verdict}")
-else:
+    else:
     if computingmark < 0 or computingmark > 100:
         print("Invalid mark for Intro to Computing. Enter a mark from 0 to 100.")
 
