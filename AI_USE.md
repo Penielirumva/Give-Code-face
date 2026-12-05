@@ -80,7 +80,7 @@ if (0 <= computingmark <= 100 and 0 <= precalculusmark <= 100 and 0 <= fdemark <
     else:
         fdeGrade = "E"
 
-    # Decide separately whether each course meets the D+ pass mark.
+# Decide separately whether each course meets the D+ pass mark.
     pass_mark = 55
 
     if computingmark >= pass_mark:
@@ -98,7 +98,7 @@ if (0 <= computingmark <= 100 and 0 <= precalculusmark <= 100 and 0 <= fdemark <
     else:
         fde_result = "Fail"
 
-    # Calculate the average and check the overall pass rule.
+ # Calculate the average and check the overall pass rule.
     average_mark = (computingmark + precalculusmark + fdemark) / 3
 
     if (average_mark >= pass_mark and computing_result == "Pass" and precalculus_result == "Pass"
@@ -107,7 +107,7 @@ if (0 <= computingmark <= 100 and 0 <= precalculusmark <= 100 and 0 <= fdemark <
     else:
         overall_verdict = "Fail"
 
-    # Display each course result, then the average and verdict.
+ # Display each course result, then the average and verdict.
     print("\nGrade Checker Results")
     print(f"Intro to Computing: {computingGrade} ({computing_result})")
     print(f"WOC Precalculus I: {precalculusGrade} ({precalculus_result})")
