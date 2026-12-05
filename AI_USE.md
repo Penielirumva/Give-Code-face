@@ -3,7 +3,7 @@
 **Platform:** ChatGPT Sites  
 **Project:** CS 111 Grade Checker
 
-## Prompt 1 — Build the Grade Checker
+## Prompt 1: Build the Grade Checker
 
 Build a simple, mobile-friendly Grade Checker using the Python program below. Accept three whole-number marks from 0 to 100. Keep the same grade cutoffs, pass rules, and course-specific error messages. Show each course’s letter grade and pass or fail result, followed by the average and overall verdict. Display the average as a whole percentage by dropping the decimal part.
 The Python code supplied for the first website version used the original course label, `WOC Precalculus I`.
@@ -126,13 +126,13 @@ The Python code supplied for the first website version used the original course 
 
 **What changed:** ChatGPT Sites built the website with three mark fields, a Check grades button, course results, a whole-number average, an overall verdict, and course-specific error messages.
 
-## Prompt 2 — Make the Website Public
+## Prompt 2: Make the Website Public
 
 Make the Grade Checker website public so anyone with the link can open and use it without signing in.
 
 **What changed:** The website became accessible to anyone with the link.
 
-## Prompt 3 — Correct the Course Name
+## Prompt 3: Correct the Course Name
 
 WOC and Precalculus I are separate courses. Use Precalculus I as the second course. Update its input label, course result, and invalid-mark message.
 
