@@ -1,7 +1,7 @@
 # Grade Checker
 
 **Name:** Irunva Peniel  
-**Cohort:** A  
+**Cohort:** D  
 **Course:** CS 111, Introduction to Computing  
 **Assignment:** Give Your Code a Face  
 **Chosen brief:** Grade Checker
